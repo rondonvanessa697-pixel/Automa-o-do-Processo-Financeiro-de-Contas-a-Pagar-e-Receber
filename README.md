@@ -1,0 +1,1 @@
+# Automa-o-do-Processo-Financeiro-de-Contas-a-Pagar-e-Receber
